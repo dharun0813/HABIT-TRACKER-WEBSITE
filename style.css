@@ -1,0 +1,36 @@
+body {
+  background: #f5f7fb;
+}
+
+.container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* 🔥 IMAGE STYLE */
+.habit-img {
+  width: 150px;
+  opacity: 0.9;
+}
+
+/* ✅ ADD HERE 👇 (best place) */
+.dashboard-img {
+  max-width: 260px;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.dashboard-img:hover {
+  transform: scale(1.05);
+}
+
+/* TABLE */
+table img {
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.badge {
+  padding: 6px 10px;
+}
